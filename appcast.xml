@@ -3,6 +3,40 @@
     <channel>
         <title>OpenUsage</title>
         <item>
+            <title>0.8.2</title>
+            <pubDate>Fri, 18 Dec 2026 23:06:51 +0530</pubDate>
+            <sparkle:version>943</sparkle:version>
+            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Fiaxe's fork of OpenUsage, updated to upstream OpenUsage [0.8.2](https://github.com/robinebers/openusage/releases/tag/v0.8.2) plus the fixes upstream has made since. Everything from the last Fiaxe release is kept.
+
+## Fiaxe additions
+
+- **Daily usage charts**: a chart button on an account shows how much of each limit was used per day, tracked on this Mac. Usage breakdowns for multi-day windows also show a chart by day.
+- Saved sign-ins from an original OpenUsage install move into the Fiaxe Keychain service the first time they're read.
+- Still included: Inworld, Sarvam, DeepSeek, and Plivo; Claude long-lived tokens; **Show Amounts In** for other currencies; Fiaxe's own bundle ID and update feed; upstream telemetry off.
+
+## From upstream OpenUsage
+
+### New features
+- Choose and reorder menu bar readings in **All Usage → Customize**, and open Display settings from there.
+- An **Enabled** switch on an account's page pauses it without removing it.
+- The `openusage` command can ask the running app for fresh usage with `--refresh`.
+- Antigravity limits are tracked again through Google's official CLI, refresh on their own, and work with `agy` installed by mise.
+- Add or replace an OpenCode Go API key, or sign in through Console as before.
+- Cursor is now **Grok Build**. Existing accounts, pins, and layouts carry over.
+- OpenUsage follows your macOS language, with Simplified Chinese throughout. New Fiaxe-only text is in English for now.
+
+### Bug fixes
+- Forged preferences can no longer redirect sign-ins or hub keys (security fix).
+- The menu bar dashboard stays above other apps, and the menu bar no longer flashes when nearby status items crowd it.
+- Settings unloads when the panel closes.
+
+**Upstream changelog**: [v0.8.1...main](https://github.com/robinebers/openusage/compare/v0.8.1...ecfa390c2516de48ea05a91e9c5ea364be620861)
+]]></description>
+            <enclosure url="https://github.com/fiaxe-hq/fiaxe-usage-releases/releases/download/v0.8.2/OpenUsage-0.8.2.dmg" length="21599567" type="application/octet-stream" sparkle:edSignature="51Qp36j6mDKyPrMRJwnYkh4+WNmG7n9Uav0IznPRw8oeCipfaJtVtjkFb4DN7E+0qAopTZN0xP7vdLI1PRI8Bg=="/>
+        </item>
+        <item>
             <title>0.8.1-beta.4</title>
             <pubDate>Sat, 21 Nov 2026 00:15:09 +0530</pubDate>
             <sparkle:channel>beta</sparkle:channel>
